@@ -71,6 +71,7 @@ export default async function PrivacyPage() {
               <li>{t('section5Links')}</li>
               <li>{t('section5Clicks')}</li>
               <li>{t('section5Logs')}</li>
+              <li>{t('section5Backups')}</li>
             </ul>
           </Section>
 
@@ -80,6 +81,10 @@ export default async function PrivacyPage() {
             <div className="bg-card border border-border rounded-lg p-4 mt-3">
               <p className="font-medium text-foreground mb-1">{t('section6HostingTitle')}</p>
               <p className="text-small text-muted-foreground">{t('section6HostingText')}</p>
+            </div>
+            <div className="bg-card border border-border rounded-lg p-4 mt-3">
+              <p className="font-medium text-foreground mb-1">{t('section6BackupTitle')}</p>
+              <p className="text-small text-muted-foreground">{t('section6BackupText')}</p>
             </div>
             <div className="bg-card border border-border rounded-lg p-4 mt-3">
               <p className="font-medium text-foreground mb-1">{t('section6TurnstileTitle')}</p>
